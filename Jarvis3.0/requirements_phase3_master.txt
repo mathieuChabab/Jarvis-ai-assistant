@@ -1,0 +1,10 @@
+﻿keyboard
+numpy
+openwakeword
+pyautogui
+pyperclip
+pyttsx3
+requests
+scipy
+send2trash
+sounddevice

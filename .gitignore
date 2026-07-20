@@ -1,0 +1,13 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+logs/*.log
+logs/*.jsonl
+logs/last_failure.json
+logs/last_trace.json
+*.tmp
+*.bak
+*.backup
